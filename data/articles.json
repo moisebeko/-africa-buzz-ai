@@ -1,4 +1,405 @@
 {
-  "updated_at": "2026-12-12T09:31:49.863898+00:00",
-  "articles": []
+  "updated_at": "2026-12-13T04:22:47.809658+00:00",
+  "articles": [
+    {
+      "category": "Cameroun",
+      "title": "PSG – Paris FC : Quentin Ndjantou illumine le derby - Actu Cameroun",
+      "summary": "PSG – Paris FC : Quentin Ndjantou illumine le derby &nbsp;&nbsp; Actu Cameroun",
+      "source": "Actu Cameroun",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdUhIWDRnNHhyUll4ZTZMRnBrMFBlMlRnOUtOYXVxd3lSM0hSVGE5dVVNU2gxVkJNYXhXMWxiQkg5N0tBZXVNMVFBNm5yTzdNdGxkTkc4aXE4UThIOUI0dDltWk9nbUJFREdrTE1lZ0lwWEYwOHZTSTkyQVZTRW16NzBKdmVoQXdjcUVsbA?oc=5",
+      "published": "Sat, 12 Dec 2026 22:38:33 GMT"
+    },
+    {
+      "category": "Cameroun",
+      "title": "Cameroun, Côte d'Ivoire, RDC: trois coups de coeur pour un voyage inoubliable en Afrique - tv5monde",
+      "summary": "Cameroun, Côte d'Ivoire, RDC: trois coups de coeur pour un voyage inoubliable en Afrique &nbsp;&nbsp; tv5monde",
+      "source": "tv5monde",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUnRXUDdYeWdkem4tNUM0eS1XcXFvb2lOdVdSd3NkSk9TQ3BvRXRHc2RoOHZuMktFcWFBS2hTLWNuRkFiM001OGtDbE5DQWE3eXRURnk1SGJsRWZpOHpvWGNSYWNwOHJpaERBeTNxLTJwVUJRNS1iLTdtVlJlcXExaE1uRnRpeVpjdUxoZ1JlRlB3QjdXaDJzYnRGQ0NwQzJzc3J6SHo3bE1NRWdBM3h1SzZTRDcwOG9EYWRuQkphUWh6YjdOVnFHR2dmczV3QQ?oc=5",
+      "published": "Fri, 11 Dec 2026 19:46:00 GMT"
+    },
+    {
+      "category": "Cameroun",
+      "title": "L’équipe de France hérite de l'Islande, la Jamaïque et le Cameroun lors de la Coupe du monde féminine 2027 - franceinfo",
+      "summary": "L’équipe de France hérite de l'Islande, la Jamaïque et le Cameroun lors de la Coupe du monde féminine 2027 &nbsp;&nbsp; franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQclFjWTZXTzB4R3lQZV8yVWJBX2poYTVMSmZvcUh5QVQ2dU5KSXA2eGpFaWl5T0hzODN3dVNybVJNU2RVQTdhNk9lek85Nll5UmFMWGNiSmZib3R2Vm9ld1VlbjcybGtRaVVGNlZtTU4wWURMaFlUNW50RlltVlFvcjZqcUxwYzhxUXZTUTZ3NUVmUlExaGdiZE9kU0RlOW55a3NNa2huRFdCUXltM1RpUHcxNkIzZVBMaVIxRE1WZHhkU3lzWDNkNmh0bUZhNVZnQ3NoSk82dFlJTTZ1OVpJb3ZsTXRfUjRqNGJEUkdwbkpnZHFuU2t6ZkV3LXlJb0laQ1Fv?oc=5",
+      "published": "Fri, 11 Dec 2026 17:40:56 GMT"
+    },
+    {
+      "category": "Cameroun",
+      "title": "Appels sur l'actualité - VOS RÉACTIONS - Cameroun: les partis sont-ils prêts pour les scrutins de février? - RFI",
+      "summary": "Appels sur l'actualité - VOS RÉACTIONS - Cameroun: les partis sont-ils prêts pour les scrutins de février? &nbsp;&nbsp; RFI",
+      "source": "RFI",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNckl2dVZiWXNFcWtpNlJxZDBJQjZCbldfSHFhTHVuYkVFZV9mSlBRWEVhOFBxQXk3dk40Z09IaGZWVlRCcmxBUnVyQVIyekhENWx5dG9FOHFIUFpRVmpEbGotQVMtMzZWNExHRzlaejRUbjdGTXNxZWZST24tSEtFV095VWJBQ2VCNnhOR2pCbXQtT3pFNHJ3ek4zcVhvaENpTndvYjdJekdrQ1ZrNi0zdXNhN0J4YUFzc1NfMXpkOTg5Rm83bHlGeWl4TFU3RXpFSGhUUG9DeHNuaDBOcHdueVowNGJTLUVMb3FoejlyVi0ydw?oc=5",
+      "published": "Wed, 09 Dec 2026 08:40:45 GMT"
+    },
+    {
+      "category": "Cameroun",
+      "title": "Cameroun : le MRC défend la liste de Maurice Kamto devant le Conseil constitutionnel - ACTUALITÉS - - Journal Chrétien",
+      "summary": "Cameroun : le MRC défend la liste de Maurice Kamto devant le Conseil constitutionnel - ACTUALITÉS - &nbsp;&nbsp; Journal Chrétien",
+      "source": "Journal Chrétien",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQa2JUaTl3Y0J3Z2tZV0N3Mm1VSUptVll4MGlKWHVPMnBQSnp1a2lUWFFvRzRiZzliY1hxM2ZsVkU4VGJTajlIUWEwLXQ0MVZFRVpLeEJfUjRYcXJVYjF6WmxTUG1mTU9BcGVQNUZfakY2alUwQzFCbUhPTmhYbFFFbm5qTURvNnI2clhHb0F2RWJsdHFVd0FZZ2UzS1lYTXFWOUZQSnVFaG9YQmxsQlh6Y0NncWFiUmJjdTJqOUVTanRfaXh0Ny14VGYxT0hrZw?oc=5",
+      "published": "Sat, 12 Dec 2026 18:28:19 GMT"
+    },
+    {
+      "category": "Cameroun",
+      "title": "Football-Les Bleues face à l'Islande, la Jamaïque et le Cameroun au Mondial 2027 - Boursorama",
+      "summary": "Football-Les Bleues face à l'Islande, la Jamaïque et le Cameroun au Mondial 2027 &nbsp;&nbsp; Boursorama",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMW9UOGFVYV9naFVTNkNsVUk4dkh0NDJyd2taVks4WnZRSVFfNV9JS1JhSzB0bjY2cWlIUG5vZlV0WVM1dENxM3Z0aWt0Slgtb0FHMTZfVFdOdnE1YWkzMVNMdDlKOFRhTXZBeEx1TkJtR2ZNOHJrR2dJYkpiSzIxdHRJZ1hoUFFuYUhBRC1HUjNMYUhDN25sMjhfVFVlU2VYMUZNU2xSOTRmdmZKQXhpc3dwSnJHM0R3TG5saXV5X1RUZE5iNXhhdVdkSHkxXzRPbGNyWGVHTHZxeEVHRDlMTHNScGhzOElPM2hzQWZGdjFKY0ZtdFVJc2M3aGVseFB60gGGAkFVX3lxTE9YVEFsb2tmMi1LODhrdnA3LW12Q21IUmhmd3ZrVlRLVVZicHlSYnJYZWtTUlBJZmQ3RWZPS2JIR041ZU9qSFl4SG1zNWcxUmRvakxhQTdOd0ZfYVozSTJlSExCMTl2YlQ0bS1mNG5jWDc3UjVuLWRFUXZubGEzWm1QY25WM2NuX2RGUVhxVk1DZ1EwLVhienNSYWU0RzlYVTUyMFNfMUotMHlEQ1ZPNnJYR3o5QmRKc1I5XzRiQXVEV095TnJZdUE5VTh2Sl9nLXR5dDI4QVdaejgtXzJXT2pUN3Zpa2tiOEc0a1hQbUItbWM2SlA0T2pQeXZYQkRnd0hpcjhiUmc?oc=5",
+      "published": "Fri, 11 Dec 2026 18:08:08 GMT"
+    },
+    {
+      "category": "Cameroun",
+      "title": "Au Mondial, les Bleues affronteront la Jamaïque, l’Islande et le Cameroun - 20 Minutes",
+      "summary": "Au Mondial, les Bleues affronteront la Jamaïque, l’Islande et le Cameroun &nbsp;&nbsp; 20 Minutes",
+      "source": "20 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcE03NmtxeXZNVl9WNE83eGpXNEYwb1NIcWRpc2VSN21fTURhNHhIUWRBRlFYNTVFY1EySVdiQS1seVdVdGJWMktUdl9MNmdvZHpGZHk0UnZMZ0VrdTc3NlZxYld0TTJGS3gzNUgwMTAzcUFkRWVBanU2ODRlRWVPcWEzekUzM2RLREsybS1ILUNrYWRodDNQQVh2dDVoWmZObW5DMXNZMHFVUHctTmQ1M2d4d3NUMDZ1QnBxQWo0R2FrQUpnN0hvVjlDRlhOWFBDbm8yclVrb29mNVdvN3h0RFhR?oc=5",
+      "published": "Fri, 11 Dec 2026 18:24:00 GMT"
+    },
+    {
+      "category": "Cameroun",
+      "title": "La France dans le groupe de l'Islande, la Jamaïque et le Cameroun à la Coupe du monde 2027 - Flashscore.fr",
+      "summary": "La France dans le groupe de l'Islande, la Jamaïque et le Cameroun à la Coupe du monde 2027 &nbsp;&nbsp; Flashscore.fr",
+      "source": "Flashscore.fr",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdm9lV2haeHZPdFhyQzk1ejFkZmZXQWUtYkJ3Y2x5ZXQzcWRyaFZIYkxpT1RuZWJMODdfcS1pS1NHQmtNLXRuWVdCazJzUVp0ekczUUJhZVdwc2ZTSjFMV05ITmpWTHJ1TzJkZTNfb2tVb256MXNPWXZ5cXhpSG0wcXpsanVaUDZGT3FQaG1xTS1WM19nR1JiQ21ubmU4c3BOaUlMUU0tQUt4RTJvYm1Ma2d4OGF2OUFYdTJ6UHlOckdEbFgtQ1dDTFQ3SmVJaFVmWlE?oc=5",
+      "published": "Sat, 12 Dec 2026 08:30:41 GMT"
+    },
+    {
+      "category": "Cameroun",
+      "title": "Législatives au Cameroun : pourquoi le rejet de plusieurs listes de l’opposition fait polémique - Jeune Afrique",
+      "summary": "Législatives au Cameroun : pourquoi le rejet de plusieurs listes de l’opposition fait polémique &nbsp;&nbsp; Jeune Afrique",
+      "source": "Jeune Afrique",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOelFRSklJZUlSUUxxelNsT1VqM2puNTU5NUUwbTJkUFpjTTJISGJ0WWRIRG5qajR1THpQYXd2YmVvdkFQZzFDRlVIR0JBS01oNXgzS2s5alEzaFNEdTZHMVdtazc3dEtPbGdSaVlKZzJEQU4teDFDTWRvV2llcjJtVVZLaDFfNjhOZVV2OXdraWFzOEZtWDRmdWRCZWhoNndrUExMY1pHc0U4blNMbmpTZWRqYUFySjRvSlNVcWh0eWlOdWZ4ZVBFNmhZNFJuU2kwMG9tWEQtVQ?oc=5",
+      "published": "Fri, 11 Dec 2026 15:25:00 GMT"
+    },
+    {
+      "category": "Cameroun",
+      "title": "Mondial 2027 : l'Islande, la Jamaïque et le Cameroun au menu des Bleues en phase de poules - Yahoo Actualités",
+      "summary": "Mondial 2027 : l'Islande, la Jamaïque et le Cameroun au menu des Bleues en phase de poules &nbsp;&nbsp; Yahoo Actualités",
+      "source": "Yahoo Actualités",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPekpucTJmTEpmZ21TYS1lNUM2UGtUT3BDeEZLOVU4a3lwYXRTSUlfWXVzSjBfeW10Q3BiQlJEQ01tSDE0YS1jUkhwMERmYmU0eVM0SENTMnFsTk5PY3dBUFNCLXFGNUJabnZ4T2E5VUVab242QTJpMGppZGtFeDgtd3JpWE5EMVZ4bTRvblln?oc=5",
+      "published": "Fri, 11 Dec 2026 17:40:21 GMT"
+    },
+    {
+      "category": "Afrique",
+      "title": "Afrique: Revue de presse de l'Afrique Francophone du 12 décembre 2026 - allAfrica.fr",
+      "summary": "Afrique: Revue de presse de l'Afrique Francophone du 12 décembre 2026 &nbsp;&nbsp; allAfrica.fr",
+      "source": "allAfrica.fr",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBob05KLWtJa296bnhXXzRybkNpSXJZR1NGam9NY3Y2Wkl1em01VTFlS1lsd0Vsak9mOUJCbnJJNWg1ZmdPaUpTNDNVb0d5bzA3clpHTnU3MUw5WGpjM05B?oc=5",
+      "published": "Sat, 12 Dec 2026 10:16:28 GMT"
+    },
+    {
+      "category": "Afrique",
+      "title": "Afrique francophone : 32 % des entreprises utilisent l’IA, le manque de compétences freine l’adoption - Socialnetlink",
+      "summary": "Afrique francophone : 32 % des entreprises utilisent l’IA, le manque de compétences freine l’adoption &nbsp;&nbsp; Socialnetlink",
+      "source": "Socialnetlink",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaHZ3YnRmWURtWWJRQnNUVnNTVUlXZm9OZVo1YjdHWmZfME0yMi1IakJvUWtkT3V1QXZzWlBURzlyaktxNmFMdXY1dm5mY2p3OUdZeHN4RFNnWmQ1eTdPaHdlZUFlWGliSUNydmR2TG1CNjE4MGZuUXdHS1pRZ1dwYU5RSjZESC1mS1JBcg?oc=5",
+      "published": "Thu, 10 Dec 2026 14:59:58 GMT"
+    },
+    {
+      "category": "Afrique",
+      "title": "À l’ONU, l’Afrique réclame davantage de poids dans l’ordre mondial - UN News",
+      "summary": "À l’ONU, l’Afrique réclame davantage de poids dans l’ordre mondial &nbsp;&nbsp; UN News",
+      "source": "UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JU3B2WDZfSTMwUF9vM19zYzJGQnVUai1qUmRYNlRuTG91WG5EYlpKQW16UDVyNFlmYThXem1OZ3VqUVJna2RibHBIeE15Z01RYmE4c1Z5Yw?oc=5",
+      "published": "Mon, 28 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "category": "Afrique",
+      "title": "Afrique: Revue de presse de l'Afrique Francophone du 10 décembre 2026 - allAfrica.fr",
+      "summary": "Afrique: Revue de presse de l'Afrique Francophone du 10 décembre 2026 &nbsp;&nbsp; allAfrica.fr",
+      "source": "allAfrica.fr",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPUmlTT1FKMnE1NklNRnNQZFRQcV9xaFB5dnRpTXFlSXVDQnVlUGlmVWlWZHNkZjhUYXRnT3l2Rk1FTElERkxMYW1LcnV2cDRaVFVQSmlKVUZ1S0I1VDFv?oc=5",
+      "published": "Thu, 10 Dec 2026 10:04:43 GMT"
+    },
+    {
+      "category": "Afrique",
+      "title": "À Paris, le Forum du livre numérique et audio en Afrique francophone se tiendra les 24 et 25 novembre - Livres Hebdo",
+      "summary": "À Paris, le Forum du livre numérique et audio en Afrique francophone se tiendra les 24 et 25 novembre &nbsp;&nbsp; Livres Hebdo",
+      "source": "Livres Hebdo",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTlBKSktNVlpjVTFmVlZwZ2FDMWFJNTAyUjJZLVpkeFlIcXlwQk1OdGpqcUlSeUtHbFJwX1JyX1lqcjVkbzZBRVM2MEJSbWxRcmNfNU53S1JkcnRsNE4xbTFndjNKZU94ZTA3azFXeFE5UXNLZU0tY0lPbnFnZlJ4blkzWG1sSTM1OUN4UnlNZk5lRWtiaVJqSzl6OFR2N0c3U0J6ZWktN1g1Y0lCRm5OOENkVDh0bUZGeDBqVGRjdjM5Zw?oc=5",
+      "published": "Fri, 20 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "category": "Afrique",
+      "title": "VIDÉO. Bénin: lancement du Salon des industries musicales d'Afrique francophone - tv5monde",
+      "summary": "VIDÉO. Bénin: lancement du Salon des industries musicales d'Afrique francophone &nbsp;&nbsp; tv5monde",
+      "source": "tv5monde",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdmtUclQ0MWczVXE3THcwY2RSanBybHNpZUxBRUEwdU9VX3M2VTI0OFhHN3VFb2NReGJIZkNhQ1ZKQUdjTFZHU2xJY29hQTlLRzFfZHhseDh1MlB6U3h6dl81QVRFcUgwRHNHQmc0YWdYZjZxOHBoYlVHOE5iMmd6N3EzWldvT1JPOTFBMEFqNXVSMmx3a1M4QVJON0tHQ0RCMHpCeURPNUZRX0kwdUd0SE1rcGoweXctdHFrdHg2TXgtYzA?oc=5",
+      "published": "Thu, 12 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "category": "Afrique",
+      "title": "Revue des sites d’actualité africaine francophone - 237online.com",
+      "summary": "Revue des sites d’actualité africaine francophone &nbsp;&nbsp; 237online.com",
+      "source": "237online.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE03WFAwVHB2OFYycGJtcnl1Z1BXdTAtaW1PdzJNVmVqcGNhYjZnMEtUa0luMi0zSmpISzhsa1RoMlJXRUV3d1djRzliZXNsQTBZdEhyVVZjWTZpZVAxY1pMVkk5bWlpNTE2N0NiYmRVRUo5ZmdsTlNTSkJR?oc=5",
+      "published": "Thu, 12 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "category": "Afrique",
+      "title": "Afrique francophone: le niveau catastrophique des jeunes élèves pose problème - Yahoo Actualités",
+      "summary": "Afrique francophone: le niveau catastrophique des jeunes élèves pose problème &nbsp;&nbsp; Yahoo Actualités",
+      "source": "Yahoo Actualités",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcFk1bUptSjRMQW9teEk3UVBuY3diYWJjYlZjN2tudVFraWJRTGtDbmVPWkxLZzJPc1RZc2dfVm9rNVV6QlZ3Vmxxa0J1RG5PLVFuNFpDTHZZOXVHM01fM0tMWjF3NXRReWdCdVhUTzE3c2RKa3lRRXBqNTNOcUJZaGFDcUd4VkM0V1lNc3BuNWRJbzA?oc=5",
+      "published": "Wed, 04 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "category": "Afrique",
+      "title": "POINT DE VUE. Afrique francophone : la perte d’influence française - Ouest-France",
+      "summary": "POINT DE VUE. Afrique francophone : la perte d’influence française &nbsp;&nbsp; Ouest-France",
+      "source": "Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeWRLSE1rS2M1Y1dYNV8xSWlMaXk2RjJaN3lfS3JoNjFXMHpiQXJjOW1rMVNINFRqdy1TQk40SE9Cb3dPa2pyZGhoU29mOGJKck0wMjZUTFhhWVh5SGdITUVYVndNSmtfUzJHejZjMVpEQ1RnNVhYVk0wamMxdi1LZ1pfcExzYkJMUW9lQ09BM1BVYjBXSWNLU2xTX2hLRzFfSTlSV0pBLWI2SU4zVkFZbU50dXE3VG1LV3l3TTNkVVUzVkxYelo4YUFFR0pKN2ZBR2hZ?oc=5",
+      "published": "Thu, 30 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "category": "Afrique",
+      "title": "Salon du livre d’Afrique francophone : quand Accra devient un pont entre les Afriques - Africa News Agency",
+      "summary": "Salon du livre d’Afrique francophone : quand Accra devient un pont entre les Afriques &nbsp;&nbsp; Africa News Agency",
+      "source": "Africa News Agency",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNElsck9JdS1uNDB5SlpGMGs5ZmpKYmUtN3FWYjhWQWlXc0RNQTd2N2UyOHFtcnl4VVkwNE5Xcmc2aUw0ZGxUc1JlUWYzSjljdlVNUjYzVnhEWjNHdEZucVlrbFk1VW1sekJMWkkxX0w2QWlUUTF0SkhLblp1X1k0WU9tb3BiQ1FTbXFNa2Z1NGJRZE9PTXgwbzUxWHhSbFQ1U2Q5YklORTRKQWVlUlhId29sRWk?oc=5",
+      "published": "Mon, 31 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "category": "Sport",
+      "title": "Danny Namaso : le champion du monde anglais mobilisé pour la crise oubliée du Cameroun - BBC",
+      "summary": "Danny Namaso : le champion du monde anglais mobilisé pour la crise oubliée du Cameroun &nbsp;&nbsp; BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zTVFObVFTQXRKTUNRM2ZQZ2doSWZVYWFfU2piNTZhZzhYak13clhsUi1SWjJQQlVEZFJaRHdsMDcxUDJwbXFwU0x2OFpUcktCRUI0T3FsamVxYXVsdThr0gFkQVVfeXFMTXVYTy1aRk5hT3I2WVpxTUk0eWNXcjduclNYX0VzMzZSVmhNTTU4S1pUUzN3UUNWUURFUldYbHlUYjZlZlQtUFJiUlNxOC0xRXN3bWNQVE1vTkRGWnkwZG9qXzBJQQ?oc=5",
+      "published": "Tue, 08 Dec 2026 14:37:17 GMT"
+    },
+    {
+      "category": "Sport",
+      "title": "Le Cameroun déroule face à la Namibie et a déjà presque son ticket en poche pour la Coupe d'Afrique des Nations 2027 - L'Équipe",
+      "summary": "Le Cameroun déroule face à la Namibie et a déjà presque son ticket en poche pour la Coupe d'Afrique des Nations 2027 &nbsp;&nbsp; L'Équipe",
+      "source": "L'Équipe",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbV83eHdTemxydDM4WnZDNmlBRjRjWG5wMGc2dXZ6eXdZY1IwamQwU0xPemc0aTBJX3laQVVHcXk1ZkNEaHB3ZkZWS3l4ZzBTZ1ZJM2NhMVV3MTN2TGt3NlV6eUlOeEUyTVRkUUNVcXEtcjlyVmJIN3JvSXY2emZjMENNRTk2SmtsU18yZjdtVWRGbVZfTW03MTdHYnU4WmMxVVZUelMxMTR0M01LZ2tIRGRmbkxuRGRXQ19ZMkNfVzNkamdxdW1OZGhpa2s4VDllNEVVUUZjdTZIUWFQTzd4UW5fRlh3NnJTeTZhUzdsVkoxY1Q1MFp4c2pPUQ?oc=5",
+      "published": "Mon, 16 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "category": "Sport",
+      "title": "Ballon d’or africain. Hakimi et le Maroc récompensés chez les hommes, Chawinga et le Cameroun chez les dames… Retrouvez le palmarès complet - Ouest-France",
+      "summary": "Ballon d’or africain. Hakimi et le Maroc récompensés chez les hommes, Chawinga et le Cameroun chez les dames… Retrouvez le palmarès complet &nbsp;&nbsp; Ouest-France",
+      "source": "Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOZzRxNWFKYlZaOTVLbjMzX3J5UzI1dEFjZk9HWTZBNFpDX0o2aW1uN1lYSmZDS2lvRjc4RDE5RUthcmw5czdLTi00ZmJGRzByMHpka1hJRVptamZNQnN4b2RMMlZFdUNoM2MtckdUV3c1ODd3VnYza3AtTnFkSUphem1EQnU5LUdxMkdDSjc0QXExWjE1UTNyczhleHJ4N0ZBWjFDM3g1ZUFrLXVlRHAyNEFoaHA1NXI5cWxPUVB5dG5MMEJOTkVpOWZxbXNLQkdNaExTOVplNV9lVVI5ZjVIR3ZRc014al82TG9CNXhqZlAzZWdmRzJEQ0lfVTZuWl9BVDNUSXpYS0trVEQwRTJycDhLOFZUd1BCNndQS2hHVlRHUkw0TU9uT09zZ09qQW5VakxYeE5jZHNCQUdPM19mU21CVkJjOU5FY29R?oc=5",
+      "published": "Wed, 02 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "category": "Sport",
+      "title": "Éliminatoires CAN 2027: le Sénégal et le Cameroun ont un pied en phase finale - RFI",
+      "summary": "Éliminatoires CAN 2027: le Sénégal et le Cameroun ont un pied en phase finale &nbsp;&nbsp; RFI",
+      "source": "RFI",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS2pxT2QxNUlPaEJKQlJwMGZuaXlOZ2JkdnprRWd3a1otVTRnazFTV0F5bXpmQnVEazZIWXFvNmE4dWtfbTdpd0Q1RkNTelY3cnpxWEZlVEQ2SU16eTRjaVc5Q3hIbldpX193SkFpZ3UzeE1pMV8yR0o5SEpCLXV1QzZrRHoxVE5PR083aEsybi0yajNQUkowMkhwaFVzY2JlZW9iOUVUR1ROYklHMks5eUtQQWNoczNVVVpCZ0F3d2xteFBQTGdYSG1fSVFHVjI1?oc=5",
+      "published": "Mon, 16 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "category": "Sport",
+      "title": "Football. Après avoir déniché Yan Diomandé, Roc Nation accélère son développement en Afrique - africaradio.com",
+      "summary": "Football. Après avoir déniché Yan Diomandé, Roc Nation accélère son développement en Afrique &nbsp;&nbsp; africaradio.com",
+      "source": "africaradio.com",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbF96ZENYR1BXZzdkSm1hc0owd2FtdEtDMDRxWFV0c0R2enFzSTJEVUpBd1pCcjNaMTFmcDBZNDB1NU9NWk1ub0RJRmswRFJ1LWY0V1NNX0V5LThfRXFRaTRiVEF5VTNpVlRnSHVKbHN4U2Zfa25Cbmc2YlNIZ1ZVcDdZalUtUWRQNHJQTWRzQm0ta0x1SlFlN3hDYjhYLVJtOTN1RzN3eWNaOFEwWjZZX2gybC0ycG91cUpocUgxTUt4OW5pamNDeTBQNnBGbHQy?oc=5",
+      "published": "Mon, 16 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "category": "Sport",
+      "title": "\"On est liés à vie\". La belle histoire de Philippe Ciccarini, vainqueur de la Coupe d'Afrique des Nations féminine avec le Cameroun - France 3 Régions",
+      "summary": "\"On est liés à vie\". La belle histoire de Philippe Ciccarini, vainqueur de la Coupe d'Afrique des Nations féminine avec le Cameroun &nbsp;&nbsp; France 3 Régions",
+      "source": "France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxONjRNRTg4YUpkR1lodUtBZXc2cnNoY0xyUlEzeUZjWF9NQWlxREgxenB5ZWd5OE1TM2wteXVKeU0tcDg0Zk8yOHA1VTdRbl9uVVdaMEVGeURHWVF1bDNYX2FMdzgwWFI3NTJEcVV6dC1BZ2NYdWl0U3VxVDlwVnNReFhVdGt0TDBMOWVvVzVSQ3ZweENlTjFFLXJOQUIwTGxXVURtdVkxVUV3dXZYVG5TR0dOZFVkR1UxOWwxZEJPRnRGVW1ZQ0VXZlZBU0ZzeERqclFGMTgzME1ocmN1cmpFdGxETlhkVl9sX2hzaWtKekdGVnIyM2ZjUGcxVG5tVWc1eEExZldtLXQzSFRJOWxJMGlB?oc=5",
+      "published": "Sun, 11 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "category": "Sport",
+      "title": "Cameroun : Samuel Eto’o se positionne pour devenir président de la CAF - Foot Mercato",
+      "summary": "Cameroun : Samuel Eto’o se positionne pour devenir président de la CAF &nbsp;&nbsp; Foot Mercato",
+      "source": "Foot Mercato",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZU9qM3hwcEl6N2ttMGFzdDQzbEZSbjNKVml6Q1Fyd3ltSGdIcUd6TUwxMVVzWGdtRTZLZnowbUxXSkJSVW01NTFLTHV4emZRc0FtM1hSczQwYTgtV2tZYlotVWxwOVRGTVZ0N2gtaG1wWHhkZWQzSGhER2tLTkY0d0J0Zi1uTU5UNjl0UFBBcmpuUy1iRHhTOGppZjBnRXZOZ2JXWG1WT1gzc1pNWFg2czJHUTBYeWs?oc=5",
+      "published": "Tue, 13 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "category": "Sport",
+      "title": "Foot: Le Cameroun champion d'Afrique féminin pour la première fois de son histoire - TRT Français",
+      "summary": "Foot: Le Cameroun champion d'Afrique féminin pour la première fois de son histoire &nbsp;&nbsp; TRT Français",
+      "source": "TRT Français",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CenNRMlhhVTVUbl80Zjd4VnQ5YXNYWk1uZUxhTW5PenRIQTB3a0EwdDE5Qi02b2ZBMlhnclV5ZFRZME1KWF92RjdjWnFYQ1lEVW1DVUhKU1UxSTNz?oc=5",
+      "published": "Mon, 17 Aug 2026 08:27:16 GMT"
+    },
+    {
+      "category": "Sport",
+      "title": "Les championnes d’Afrique de football du Cameroun réaffirment leur engagement pour l’éradication de la poliomyélite - Unicef",
+      "summary": "Les championnes d’Afrique de football du Cameroun réaffirment leur engagement pour l’éradication de la poliomyélite &nbsp;&nbsp; Unicef",
+      "source": "Unicef",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbDY5SWc1YnB4RHhhYWdNaUZyQkVzVm5kdWxwTVo1LXJrWDZUNklkVEJzTzBBY3F0QzVmcm1wU1FGY1RDU0xoTWRhRlg1UTZQbHg1dkVERktIOU5PMXVPU2FSaXhBN0JIQURzaGJrNHl1RTl4WHphV1pFcGRQV2RPVVhGSjhhYmhqMHhuWUNrV1FWTHl6UXNVb1h0MDJtZDhQZHoxVEtuc0hhZw?oc=5",
+      "published": "Fri, 23 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "category": "Sport",
+      "title": "CAN féminine : le Cameroun s’offre le premier titre de champion d’Afrique de son histoire - Le Parisien",
+      "summary": "CAN féminine : le Cameroun s’offre le premier titre de champion d’Afrique de son histoire &nbsp;&nbsp; Le Parisien",
+      "source": "Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOOHA1Mm5OVXRvUzVwOVY0MjFfeHdsR1F3THRlTldXcGUwQjdVU3N6d0VtNU1KamdOQ0Yya0h5S2VqNC1NLXdWY2pTSDM5c1JwSTF3ODJMTFpISnNaXzdxYVhZSWc0c3ZDakZhS1ZGejNGcDhtQlZLamE4ZGNZVW5CTGRjazlwUE5ZaXRUaXF2dUh6ckwxLUVkNTdYbC15SFNmUElJX1JqNE9BVnRkSGY0NXJtQ0pQaThMZjl0VDBvSXNIV2VWeDVjV1V0M3NKc1l1cEJ3cjQyMFB2NGdqbHJnQXhpOWh5dm9BVkRIdmQyaFlwMVhOQ2RaTkhRamtpa21zY0FFbi1oeWo3dUc2bDRCNG9EUDU2LUE5NlExenFaYVFxazA?oc=5",
+      "published": "Sun, 16 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "category": "Gaming",
+      "title": "Sacre de GTA 6, perturbation pro-Palestine, parterre de stars… Ce qu’il faut retenir des « Oscars du jeu vidéo », les Game Awards, qui ont eu lieu cette nuit à Los Angeles - Le Figaro",
+      "summary": "Sacre de GTA 6, perturbation pro-Palestine, parterre de stars… Ce qu’il faut retenir des « Oscars du jeu vidéo », les Game Awards, qui ont eu lieu cette nuit à Los Angeles &nbsp;&nbsp; Le Figaro Notre top 10 des jeux vidéo de l’année 2026 : lesquels ",
+      "source": "Le Figaro",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQOWJSajVWbDVheUhWTUpiYzdoeXV6djg3dkRqb3QxWDl6cEM0bzJ4a3V2WkdXVUs0YkZxYVF4UmkzTlY3UUp1RUZzYnNpUnpqNUthNGpzVFh4SW55QzllWXlQVG9HWVRGQXA4VDFsQTZLLXZhOFZxMjJDeFpaUldWUGlCWEFHMGoyd2NfZjRoZi1OT3BEMjhhWTl6MmRSWGRnanRvRWtKQ2xuLTlDM1Y2c1NlT0hMMjNXNEM1SWk1YzZzTnRobmFnYmxLTEd2azVoTlU2LUhpd1BvVVhsb3hFZG9wMTJvbHcwVGlMQUhOY1hmc09VUkh0WTMtc3pNbmlWMTlKVFh0RGNpQnV1Skc3MDg2UjE3czMwNDh2UFYycnBWSkUzVVFSM0poaUpBbU9nMmRfUGptQ2E?oc=5",
+      "published": "Fri, 11 Dec 2026 04:39:25 GMT"
+    },
+    {
+      "category": "Gaming",
+      "title": "Sortie de « GTA VI » : revivez les premières heures de jeu avec des joueurs et les journalistes de « Pixels » - Le Monde.fr",
+      "summary": "Sortie de « GTA VI » : revivez les premières heures de jeu avec des joueurs et les journalistes de « Pixels » &nbsp;&nbsp; Le Monde.fr",
+      "source": "Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQTZZWm1wX0ZINGJTRUJZOXZUOXJpY3JPNEtEbXRGdlMtb3BEZ1pNWVBfMkJzbzkzQ29DUk1mSTNEUFMtRDhwYmNpYnpaMVBsN2NVbjRMQzNveEN0Nk5BMV94Sm16RWc0QU9FaWRQc3l3WlI3QUJ5NFctTzEwYXFKUDVyS2tfOHhLMHZ6bFVXTzJEdm9Kc3RoV1BzNnR3SmI3S3pwWW03N0pLb0RMU0U5ME50WXRObnNJUE91WkpYWDUtaUlEZFZlZnRhZEI?oc=5",
+      "published": "Thu, 19 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "category": "Gaming",
+      "title": "TGA 2026 - La licence BioShock prend la lumière - JeuxOnLine",
+      "summary": "TGA 2026 - La licence BioShock prend la lumière &nbsp;&nbsp; JeuxOnLine",
+      "source": "JeuxOnLine",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdXNLam9rbHBGTTUzVk54bHhlLXE1Q2RMT2NjdHRnUHViVTNCUHg1TEFPYTFHOFVndUpnN1NZWG9sVVpGZTRaQ3dLbW5LakxZTS10MW51bzNVRXJlT3pUZWl0QU00ZnN1R0l3WTc4QTV2ejczaTZCMzdCRUY4RFZkbW15aXBYbzBOaWc?oc=5",
+      "published": "Sat, 12 Dec 2026 10:42:00 GMT"
+    },
+    {
+      "category": "Gaming",
+      "title": "Kingdom Hearts IV : nouvelle bande-annonce aux Game Awards, Vincent Valentine rejoint Sora - Sortir à Paris",
+      "summary": "Kingdom Hearts IV : nouvelle bande-annonce aux Game Awards, Vincent Valentine rejoint Sora &nbsp;&nbsp; Sortir à Paris",
+      "source": "Sortir à Paris",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSjdhSHRvUElROFgyTEJYbG5uOVpKQ0I2dS1iaXpETGhBWGZ4Yk0tdldsa2NnN2hFU1VyTXhSNmFneGVMVFFNeVlJZDBoemhuLWJNZU5WNFdWaWROMElKU3VkSTJuSlBxX0ctOGZDSkRBTmltNzU0OVNMVDI1RWF3Y09ub292YnNQY1RZRGZIc2NJY2RuS2tPQmw3QzlxTHMxd0dTMW92RFZzZ0dSc0VLVFVib3N0ZkdKd3NDZmNFUFNiM2kyNm1aM1EwRllSWjhTQVkyM2tSaERQVElXWHBFZQ?oc=5",
+      "published": "Sat, 12 Dec 2026 11:37:00 GMT"
+    },
+    {
+      "category": "Gaming",
+      "title": "Spyro et sa version chonky se montrent aux Game Awards dans une nouvelle vidéo - Journal du Geek",
+      "summary": "Spyro et sa version chonky se montrent aux Game Awards dans une nouvelle vidéo &nbsp;&nbsp; Journal du Geek",
+      "source": "Journal du Geek",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcUV2bVlYUl9mMVlabnBMUUdZcndKSnN0N3JRS0FiaXcxd3oxdHlZQ0NLWGthMnJzNHZoZFJoWXpEbGNXX3EwSlhERFI2ckNqRXJwaExueHZWakF1VXhHUHRNSkdaZ3JxejJFRDhTbFNEbFhya3dVR3Buc3NRMW9kanpuODhpaGh5U0VZSFdWeDdDbUxOZzhSOW5pbFYzRENrVzFuSkM5WTgxUkZkQXlXM1lSMzBlT0xNSGhwLQ?oc=5",
+      "published": "Fri, 11 Dec 2026 03:15:12 GMT"
+    },
+    {
+      "category": "Gaming",
+      "title": "11:25 Une nouvelle vidéo pour le jeu FINAL FANTASY VII REVELATION - Cowcotland.com",
+      "summary": "11:25 Une nouvelle vidéo pour le jeu FINAL FANTASY VII REVELATION &nbsp;&nbsp; Cowcotland.com",
+      "source": "Cowcotland.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQanBTOUNWUnllcDB4Y3o4Nl9QazYtSlhrSXFvMDNicmMtZGlRcjg2Zlg5V0VieWp4cnZtSzcwYUV2c2tITmhGY1JxRGs2cjJzRWhGMEVwbTlJZEhVNjhkeDc2M3JWWVZDV2IzUDFibkJQVFJEMlVlQWRYWVRaVUFSOUdFNXB3MEVsNVpDX1BuY1hEZ3d2Rk5idUxSOFBBYzRuNF9XdE93?oc=5",
+      "published": "Fri, 11 Dec 2026 10:25:35 GMT"
+    },
+    {
+      "category": "Gaming",
+      "title": "Sortie de GTA VI en direct : vue à la première personne, codes de triche, les incroyables records du jeu... - JeuxVideo.com",
+      "summary": "Sortie de GTA VI en direct : vue à la première personne, codes de triche, les incroyables records du jeu... &nbsp;&nbsp; JeuxVideo.com",
+      "source": "JeuxVideo.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONGRHaW9haENBY1M1U3ZFcU9lTHR1TEQ5NjQ1d0ZmZVZkZC1kMVgyRmRTMWxWSzlUY3pBS21hSkUzY2dud251U256a2hPT1pJSC1HYnVIb0hTMElDZUJCNGprSE44ak1Ib2VuOHFBTHZhdkV6VWQ0ejJkQTZGMzRKRHY4LW12cUVGLXVMMjc0UmFZVGd4SUlkNG56cmdyMzFORkNpM3Z1Nm9ZSERw?oc=5",
+      "published": "Fri, 20 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "category": "Gaming",
+      "title": "Résumé des annonces Nintendo Switch et Nintendo Switch 2 des Game Awards 2026 - Switch-Actu",
+      "summary": "Résumé des annonces Nintendo Switch et Nintendo Switch 2 des Game Awards 2026 &nbsp;&nbsp; Switch-Actu",
+      "source": "Switch-Actu",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOHNWbVdCWkFMWDJNeTZ3MXFBUDFFT0hlY1h0VkZoZ19TNGJadnJMMmM0R2Rxb0Q1RVhmV1IxZ19jbTJXd2M0aXNDeEhrQkxYQ2FKdUhtV2Y2dFJpazBYMFRhSTRGdUxNcm5IbWxRZmdiUURNUmFZNmZEUXhka01kbERGTVFKSWs5SlU2a2p4OGhpbXJjV2UxalRYYTBUNV8zbTlUQU9Udlk1dTU0aTJPWmFwMEJwaHFHaktKNXpn?oc=5",
+      "published": "Fri, 11 Dec 2026 07:49:37 GMT"
+    },
+    {
+      "category": "Gaming",
+      "title": "Clair Obscur: Expedition 33 : 80 000 places au Stade de France pour le plus grand concert de jeu vidéo de l'histoire - Xboxygen",
+      "summary": "Clair Obscur: Expedition 33 : 80 000 places au Stade de France pour le plus grand concert de jeu vidéo de l'histoire &nbsp;&nbsp; Xboxygen",
+      "source": "Xboxygen",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMzNGYlgzaE93cjY1Z3FIb3JoSEdyVmhtVVZ3T3RrSkRaSzdkQnd6eF96d0J0UmlmN2ZNREp4OTRESnlNdm9qV3NWMGltbmlHVUZSQVZadFVpaENrT0RmSW9hVzZINmxBWk95ZXhpd0JNbzQtR1diaVAtSDVoV3k5R1RfcTlSanFPREw3YzV1MGd2ZXhBS0JFMGdyNk80VnIxcER2T3Rhb1h0SlZkYVByWk5RX2gwelhwdHVCTDhvSE1WX2lNcTlTNlN1dGRORGd4eWFteGRrZzlNSmNSdG50UHlMTQ?oc=5",
+      "published": "Fri, 11 Dec 2026 05:40:47 GMT"
+    },
+    {
+      "category": "Gaming",
+      "title": "Twin Peaks en jeu vidéo devient enfin une réalité, avec une direction artistique bien particulière - Numerama",
+      "summary": "Twin Peaks en jeu vidéo devient enfin une réalité, avec une direction artistique bien particulière &nbsp;&nbsp; Numerama",
+      "source": "Numerama",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcmhrZXpwYnVWdU5abjE4TlVmLVhEQ1dNNkpxMlZ3SkJKbkliVS1GSXVGT2VhQ3EwSWlGb0VqbkJKeWhTeUtYZkJZdGNCQzJUbHdqMnBSTHg5Wk0yRTVDUENJMy1JalVrcWRiMGpHWkhEQUVKOHJwNE5rVnZReEo2NV80Y29mWFVmZENhWEViWnk5SFBydF80Wkd6SVljUmFrNlEzU24xM0JyTXd2UWZyYWlwUFp3TlpueGJ2MVl6OF81MkNib29ueHdzTjczczNMMnNQbnhnOXBnb0UwUlcyWg?oc=5",
+      "published": "Thu, 10 Dec 2026 14:40:19 GMT"
+    },
+    {
+      "category": "Tech",
+      "title": "Application contrôle parental : comparatif 2026 - LEPTIDIGITAL",
+      "summary": "Application contrôle parental : comparatif 2026 &nbsp;&nbsp; LEPTIDIGITAL",
+      "source": "LEPTIDIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWlVJdV9VLVVUaHVyajVjN0plemxYU2J5VmsyTmY3cjIxWm9ISkRwYVlqTndUa3pRa1c3ZjVrU2gxZkpmaDRMZVUxZGRXLW5rNXlrUU8yZVNxV3hwRzVtOTBnb1QwV1RjZEtrNGs1aGxoaGhWYno0d0hoTzRpamZmNnI1aw?oc=5",
+      "published": "Sun, 01 Nov 2026 07:00:00 GMT"
+    },
+    {
+      "category": "Tech",
+      "title": "Android 17 : Google déploie la fonction Continue activity - BlogNT",
+      "summary": "Android 17 : Google déploie la fonction Continue activity &nbsp;&nbsp; BlogNT",
+      "source": "BlogNT",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa2pxQVZYelotRmQzR2lYa0NmdnI3Z0E1WGVsU2YzNFMxdlN4b1p6b3IzY3U4TnREUjVRV3Vvc1NkaW1BRi1HOC1YcG1wSjFTZFMwV21ld1FfMHJkTy1CMVROWms4dlRlS05hUEF2U09jZmhKcFA1NHlnVFRnVkhRSzVaTW5ObHR6YWlzeGRuVQ?oc=5",
+      "published": "Fri, 18 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "category": "Tech",
+      "title": "X : l'application Android entièrement réécrite - BlogNT",
+      "summary": "X : l'application Android entièrement réécrite &nbsp;&nbsp; BlogNT",
+      "source": "BlogNT",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU25NZGM4Z0xRRzZpTHN2WTVJU3NuNWYxeVBVME9vZFRENng5ak1KT05tMjgzVW1jWENFbnpfQjZYLU80VFBqSmprdDF1eEQzMjhsMFhzQWp5LU5yUHFSbjhpaW00UUVsNk1qYVJUcXRnMlNkazl3d09mRHczVVVVdzk0WkZRRHRPUzBDaThWbTJLcVE?oc=5",
+      "published": "Thu, 23 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "category": "Tech",
+      "title": "Permissions dans les applications mobiles : les recommandations de la CNIL pour respecter la vie privée des utilisateurs - CNIL",
+      "summary": "Permissions dans les applications mobiles : les recommandations de la CNIL pour respecter la vie privée des utilisateurs &nbsp;&nbsp; CNIL",
+      "source": "CNIL",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORWh4RU01eGtuSkFkQ3hXcEN5UjA4WVg4YmlpVlJ0eURHRDZ2VlJNZUdlTjhIaWhsVWtjelkteEhkNUJQM2xmSXk0S1Q0ZFE4X3RoYXFWUWpaQzQ1S0dvSXR3M2lYcUFlaDZqeHNIdGh5ZXAxVTNob2psZVZUbWU0dkpUeFlxT1R1LXVieHBSekFIYkFGcFdubmhNNlNBU1RkRGJRRDNGaC1kbDlGTFVZVA?oc=5",
+      "published": "Tue, 14 Jan 2025 08:00:00 GMT"
+    },
+    {
+      "category": "Tech",
+      "title": "Cette nouvelle application de Google laisse l'IA prendre le contrôle de votre smartphone (en local) - Numerama",
+      "summary": "Cette nouvelle application de Google laisse l'IA prendre le contrôle de votre smartphone (en local) &nbsp;&nbsp; Numerama",
+      "source": "Numerama",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR3ljR3Q4V1BCczQ5WWdZVFNudldsYlp2X3ZCQTVxWEpuZm1LN0pLbDlxSWNxUlBOOVhXXzV6bWEzNWxRNmFpXzJnN0hmcHYwM0p3NXhXQ1VGQkczVDJFUDlGenRNc0Q1WU1GVjZjWXNKMzd0dmp5UW9lNjB1WFFfQWVWNkNmSHNtemZoaUExUVJIeVl2TWRMRXhPcG5kaFQ3QThTRTBlZ2tId2I0aDZ4SDdMUEVrQkl0MW43bVJlTzY?oc=5",
+      "published": "Tue, 07 Apr 2026 07:00:00 GMT"
+    },
+    {
+      "category": "Tech",
+      "title": "App Inventor - Créez votre application Android - technologie n°191 - éduscol STI",
+      "summary": "App Inventor - Créez votre application Android - technologie n°191 &nbsp;&nbsp; éduscol STI",
+      "source": "éduscol STI",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUkVPWVJWLU01dWx3VDJ1ckh0VkxjN0x2MG54MkN0SG04VDlrSUJwaUw1bDNlWmJtc1R2a3YxRTdPNWpUQllidkNheTZVUmdFbFJfbTNkNFdGUmE1YjRfZWkyUU16NEpsSktvNmVpWkxkMmpXNE5FZDFiZXhVMmtHOExLOUVlNG4teVE4dk5JNEtlTWFLWU0xcUxFX2JpZHdTQ3RmTC1PV19pQmZRZjc0Ynd2ZExvNGRDOXhv?oc=5",
+      "published": "Wed, 13 Jan 2016 08:00:00 GMT"
+    },
+    {
+      "category": "Tech",
+      "title": "ActuaLitté sur smartphone Android ou iPhone : mieux qu'une application - ActuaLitté.com",
+      "summary": "ActuaLitté sur smartphone Android ou iPhone : mieux qu'une application &nbsp;&nbsp; ActuaLitté.com",
+      "source": "ActuaLitté.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX1lPQXBVWGZZejR5ajRrUWhrdEF2NjVRT0xjdExNMTgzNHFnbXphNGp2NnE4MFNfdzVpTkl0eHIweFZwVzZjUUJhT0tiSTZMSzd3N3d2b01YR2UzYzJZY3kzR3gybDZJdDdjaFRhNm1QdEZLbl9saHp1TGpKaFp4SHpOX3FrbjRmMC1lLXpCMXpQX1VmNV9JSlBFTTNGTXNMaXRReHo0OERsalhtQnVwYnowZ0EyNW5aTWc?oc=5",
+      "published": "Fri, 05 Sep 2025 07:00:00 GMT"
+    },
+    {
+      "category": "Tech",
+      "title": "Trois outils de confiance pour cloner des applications sur un smartphone Android - JeuxVideo.com",
+      "summary": "Trois outils de confiance pour cloner des applications sur un smartphone Android &nbsp;&nbsp; JeuxVideo.com",
+      "source": "JeuxVideo.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ1NXQlZZM0k0RWVrbXNURWlKS205eHdxNmN2OC1XdTlFbjRoOUR2eHhQSWU5eUtRZmphVzQ5NU1Ubm91Y3gwMHBRRVJWZktyWFZUMWxmUkg2Z3ZCUlQ5eHlGTXd2YlVTeGptZ0tkOUJ6V3p4UE42YzdFWXVtdjBDV0h2ZXpfUnBuYWtIYXNBclhnenpvR3lwOUtCZmxQVG90WVUzMmJ3eEJSLTcwN0l2VWdkRUxVNnVXcVhlaUs5QUo?oc=5",
+      "published": "Tue, 14 Apr 2026 07:00:00 GMT"
+    },
+    {
+      "category": "Tech",
+      "title": "\"On va aller évidemment beaucoup plus loin\": Orange remodèle ses applications Orange et Sosh pour en faire des hubs de services dopés à l'IA et ouverts à tous - BFM",
+      "summary": "\"On va aller évidemment beaucoup plus loin\": Orange remodèle ses applications Orange et Sosh pour en faire des hubs de services dopés à l'IA et ouverts à tous &nbsp;&nbsp; BFM",
+      "source": "BFM",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQSlFBQTV0clpKLVlKcFJWNkl4c2pBajVmUWJEUTE2THhMdFBiRUZqYmlPRGlVLVhSRzBwajMxaEplcHlkZWJLOE5oVkVCZUJJX21xM0stWUc3MGlmdTVSbG95Y0x4c0NIOUY3SmZMc3kyRVNiUE83VlM1WFdUUzNfTkFVTmlZWkNIdkVuVVhTNWFudHo5c0JkWlBxV2hqT01hTF9KVVppTFFjbnh2WEtVTk5fbTAtZjVGVDNQdHd0Z1VmOTVPano1QXF5QzI4RlFEdWtNS2pXS3laTGVTdDlxTXIwTnlGTG11OHdTdHdmVGh5TTZLYnQ1bE5jRGNHaDhnMFVQZjFnY0Ruc2l3QmJiSGtLR0J4S1RvV2ZzSVZCTzc3bHM2bE56b0dvNnFvejQxcC1ObXBFMm1reEo5T3hQSFRmVjhvZw?oc=5",
+      "published": "Wed, 11 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "category": "Tech",
+      "title": "C'est la meilleure technologie pour regarder la TV : découvrez si votre box internet vous permet d'en profiter gratuitement - DegroupTest",
+      "summary": "C'est la meilleure technologie pour regarder la TV : découvrez si votre box internet vous permet d'en profiter gratuitement &nbsp;&nbsp; DegroupTest",
+      "source": "DegroupTest",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYXliTWhac3ZpQ2xEVi1aZ25GMlBEMl9fOGNUZzk2RTV5Q1hHQ2xxcnZKcW5sVWJHZl9ORENwaEFXdHl6al9SbmoweFZmVjVEY19zbkxWaUNXeHZPLVp2dkpaX3QwNU5nVWFqNmU3VW0xc3l2YV80S2lzcTZQUlV6ME1PeVoyNEZFcTRYRHFJbHNFTDRnWTlUODhUZnV0SjJLQjR0dmpGMXBrWURvdDVyNG5PSFNPU1dockRqMkh5RU1vd016SkdZS0NWT0Frd0FPdlZWT2xzTXd6cnViZVY2N0VDU2EtMnk4MWNvNVdmak8?oc=5",
+      "published": "Sat, 08 Mar 2025 08:00:00 GMT"
+    }
+  ]
 }
