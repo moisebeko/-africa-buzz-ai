@@ -1,14 +1,6 @@
 {
-  "updated_at": "2026-12-25T22:51:28.056164+00:00",
+  "updated_at": "2026-12-26T05:50:04.458437+00:00",
   "articles": [
-    {
-      "category": "Cameroun",
-      "title": "Boxe : Cédric Doumbé éteint la lumière et déconnecte Jake Paul à Dubaï - Actu Cameroun",
-      "summary": "Boxe : Cédric Doumbé éteint la lumière et déconnecte Jake Paul à Dubaï &nbsp;&nbsp; Actu Cameroun",
-      "source": "Actu Cameroun",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHdIUVZ4V2Z5VDZPejBEdUxEVEN3LS1KQ1M4Y3JwZ0R4S0ZjTVlRS291Z3NjMHhSNlNfLUF6SllhY0hZTlphTzUtR2NUd3Z0b1l4YkFCSjJaVG9ycGM0dVNvZjJXOFRiZDBsdks4WDk2SlBfSFZzdmplUGJHMF9JVEplUGRsd3U4aXNvdEpDTkNrV0o5Y2xzUk1PMHdEb0NpdUhTQURUZVQ?oc=5",
-      "published": "Fri, 25 Dec 2026 06:58:42 GMT"
-    },
     {
       "category": "Cameroun",
       "title": "Appels sur l'actualité - VOS RÉACTIONS - Cameroun: quelles conséquences après l'éviction de Maurice Kamto? - RFI",
@@ -16,6 +8,14 @@
       "source": "RFI",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNkVLNWVTclN6YkVXTlZneGZTUWw4bU1rZi1yUmVRcS1UeWlaRGtkWEFJVDFQTWFNaG9vS1F2TWNtb2k4OW1JeFg1QlZob2lGdDRpUG0wV2poZEtVSERmemtXb0dfUktHMGFPcVJPUGVNMnF4RUpUcEctMEJ3QUhOeUljTkh6UUVPZFEzUVVoQXktX0tYMVhMdkpMVG9NWEQ5bWNGZTJ3ejhhb3FDQ1UtNWpybVJDQUR3X083NXZuUkZHUXVvX3Z4aU5yODR1cGlnM1VyUVlnV1NDSFYxQnd2OU1GOE1uUnQyVENQNXFyaEFGUjlyWjd4ZQ?oc=5",
       "published": "Tue, 22 Dec 2026 08:40:36 GMT"
+    },
+    {
+      "category": "Cameroun",
+      "title": "Boxe : Cédric Doumbé éteint la lumière et déconnecte Jake Paul à Dubaï - Actu Cameroun",
+      "summary": "Boxe : Cédric Doumbé éteint la lumière et déconnecte Jake Paul à Dubaï &nbsp;&nbsp; Actu Cameroun",
+      "source": "Actu Cameroun",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHdIUVZ4V2Z5VDZPejBEdUxEVEN3LS1KQ1M4Y3JwZ0R4S0ZjTVlRS291Z3NjMHhSNlNfLUF6SllhY0hZTlphTzUtR2NUd3Z0b1l4YkFCSjJaVG9ycGM0dVNvZjJXOFRiZDBsdks4WDk2SlBfSFZzdmplUGJHMF9JVEplUGRsd3U4aXNvdEpDTkNrV0o5Y2xzUk1PMHdEb0NpdUhTQURUZVQ?oc=5",
+      "published": "Fri, 25 Dec 2026 06:58:42 GMT"
     },
     {
       "category": "Cameroun",
@@ -51,35 +51,35 @@
     },
     {
       "category": "Cameroun",
+      "title": "Noël 2026 : Paul Biya adresse un message élargi « à tous » les Camerounais - Actu Cameroun",
+      "summary": "Noël 2026 : Paul Biya adresse un message élargi « à tous » les Camerounais &nbsp;&nbsp; Actu Cameroun",
+      "source": "Actu Cameroun",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSHVCZlZsSkZoWC1rRUJNMk54VVBiS2E5UC10OWl6Ml9aa2V3SHo1TWgzMm5LYXREYTJhTURlN19IQnl1UGJyQUVPUTkzMF83cXVKdldtbEZRem52YVBHZk5rNkw3UU1UamRQYXhjbXp1ME1GMFpKWE5YUTJaWWN3NjBCZW9kdnR3OVBzcWw4TThSc2VwUlBuUVl1cVhabjRaOHdLQ0FmQXI?oc=5",
+      "published": "Fri, 25 Dec 2026 13:02:07 GMT"
+    },
+    {
+      "category": "Cameroun",
+      "title": "Fêtes de fin d'année au Cameroun : la Gendarmerie nationale renforce les contrôles routiers - Actu Cameroun",
+      "summary": "Fêtes de fin d'année au Cameroun : la Gendarmerie nationale renforce les contrôles routiers &nbsp;&nbsp; Actu Cameroun",
+      "source": "Actu Cameroun",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYTlkZFpfQkFrbVcyMTJDQmRxWEE4bkRYb2xvd0ctd3Fxb1hxZWF1UFd2TkZEVnRuWWRBV2cwS3NMM1dRRWhwM1FJT0M4SFBNZFh4dG5DOUstSV9oaDlkbDdsN0UxcjdBdlNnNzBURG1hZFlWMUNGSjctZTJXMUltNThTV3lHbWRCOXFSZVN0WkRxQlN0RTkyUTVFTkFyM3dPMktiUHVidUt0VWozNEt2VVZtUlBqbXZaRVZQMUhLU0FNdTg?oc=5",
+      "published": "Fri, 25 Dec 2026 17:25:47 GMT"
+    },
+    {
+      "category": "Cameroun",
+      "title": "Douala : 35 compteurs d’eau de la Camwater saisis chez un voleur présumé à Logbessou - Actu Cameroun",
+      "summary": "Douala : 35 compteurs d’eau de la Camwater saisis chez un voleur présumé à Logbessou &nbsp;&nbsp; Actu Cameroun",
+      "source": "Actu Cameroun",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRWlTSDlCNlRIRUN1dEw5S0c1LUwxcHRFbEQ4c1RHbWJ4aGpsSHFnTFJXNjUwcElvN2NxaF9tV1NhZk5IZldTRUcyRnNlaTlQV3pVek92aWFOTzZ3WUFkOXdXLThjTFloby1mQWcxSHZXa0FNYzJqbXNhdXU4S0p3ZzEzVW51cUFwZ1k2UkR6NmYwMXRPTXpTcGRkOFJKTUVKa1gzMDZwYmRiM2dzYTlXUk43Mm1IUHo4akE?oc=5",
+      "published": "Fri, 25 Dec 2026 12:57:21 GMT"
+    },
+    {
+      "category": "Cameroun",
       "title": "Classement OMS : le Cameroun en tête des plus gros consommateurs d’alcool en Afrique - Actu Cameroun",
       "summary": "Classement OMS : le Cameroun en tête des plus gros consommateurs d’alcool en Afrique &nbsp;&nbsp; Actu Cameroun",
       "source": "Actu Cameroun",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVlNCaVVlSDRpYTN3Ti1zUWVHTU9qcUJieWxubmdsZTBzMkZaVm96U2V2Wk9IYzgyODdSUjAwc3RObmxJZWRmMjllS0xXYllQMWozT20tLTdlV1BJMGF0TDQzUXRSM3VJUHhMc29VMWt4WENMYUVTeExRbEEyRXR6LTY3aUozbHBOUTYwQUpaSFVvRFNWZ29rUURQazJuZS1nRktVZHJDcTFxR3N1UHo3UzVnRXdtWGFBT2c?oc=5",
       "published": "Fri, 25 Dec 2026 07:22:57 GMT"
-    },
-    {
-      "category": "Cameroun",
-      "title": "Décès du Pr Robert Kpwang Kpwang : Vincent Sosthène Fouda salue « une bibliothèque vivante » - Actu Cameroun",
-      "summary": "Décès du Pr Robert Kpwang Kpwang : Vincent Sosthène Fouda salue « une bibliothèque vivante » &nbsp;&nbsp; Actu Cameroun",
-      "source": "Actu Cameroun",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQzVnQWRjRjFHYTktMGhGLXB0VlJMV3VpMHFyTE1iSUE3WGJST0lRUF92a050MHdtTlEweTJ2TFIySl83UllpSVloTVR6Q3dVQTIzRnh4MlZXaVBpNHRZS3ZwT1kwTHJ0VW1LOTVkOEh0bFVlQnRjNTRyeEpBdnN5UnNaOHprMFpOZ1FJczJ3MFNkNVJPcTloWEtJYnYyQnVMOFhUblVRMmRYT3dhaGVNaEFWblR1SHd2akpDQzBLaE4?oc=5",
-      "published": "Fri, 25 Dec 2026 07:44:37 GMT"
-    },
-    {
-      "category": "Cameroun",
-      "title": "Historique à la métropole cosmopolite : les Duala et les Ewondo face aux enjeux fonciers et culturels - Actu Cameroun",
-      "summary": "Historique à la métropole cosmopolite : les Duala et les Ewondo face aux enjeux fonciers et culturels &nbsp;&nbsp; Actu Cameroun",
-      "source": "Actu Cameroun",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRDUteEk5TlRiVHUzdXpJRGdqMklxcl9HdGFzU2x0RklOYmRXUU9wNTM5YkZ4S09FU3VfaTYzbkFhOEZ6ZWpJT19JZk9yWHJpN3Y5LUwxRnNOME1QYVpSbDV2NkhlSTdVQzZwZUt0Qk8tVWdTVlR1dnc1QjNNdjVLNXVDZzNOTHhzX2NRSXdhaTdDRmhYZWxld25qdXhJUTE1cHJ5ZHVsUEVwQ1R1NnVkb1pFS2ZtRXEzcERZYVpyREhwTE5jWFJ3VWpacWh2aUJVTlE?oc=5",
-      "published": "Fri, 25 Dec 2026 07:09:12 GMT"
-    },
-    {
-      "category": "Cameroun",
-      "title": "Cameroun : Paul Biya promulgue la loi des finances 2027, arrêtée à 9 732,2 milliards de FCFA - Actu Cameroun",
-      "summary": "Cameroun : Paul Biya promulgue la loi des finances 2027, arrêtée à 9 732,2 milliards de FCFA &nbsp;&nbsp; Actu Cameroun",
-      "source": "Actu Cameroun",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWXl5OFBOMGx1OEs4U2hzSERuNGdNZC03aExlMlBUanJCbjJxZUJJYmlBY005X2xTeUJodFVuLTdZWE5oNkFQVG9vWWNQb0FQbUFINEp3eXVPc3lEX1BiUnQ0eXA1cWlJbWFUODUyMG5mQ0R2YlIyZGdaWEdpb3dRdHdtWHJTNHZBZUJMYmREdDFPUDg0Wkw1SVA4ZkxRYllaWHlGYU90X08yYmluWDlZbzZTUVEycHhfY1gwTFBVaEpyak0?oc=5",
-      "published": "Fri, 25 Dec 2026 13:34:13 GMT"
     },
     {
       "category": "Afrique",
@@ -99,14 +99,6 @@
     },
     {
       "category": "Afrique",
-      "title": "VIDÉO. Bénin: lancement du Salon des industries musicales d'Afrique francophone - tv5monde",
-      "summary": "VIDÉO. Bénin: lancement du Salon des industries musicales d'Afrique francophone &nbsp;&nbsp; tv5monde",
-      "source": "tv5monde",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdmtUclQ0MWczVXE3THcwY2RSanBybHNpZUxBRUEwdU9VX3M2VTI0OFhHN3VFb2NReGJIZkNhQ1ZKQUdjTFZHU2xJY29hQTlLRzFfZHhseDh1MlB6U3h6dl81QVRFcUgwRHNHQmc0YWdYZjZxOHBoYlVHOE5iMmd6N3EzWldvT1JPOTFBMEFqNXVSMmx3a1M4QVJON0tHQ0RCMHpCeURPNUZRX0kwdUd0SE1rcGoweXctdHFrdHg2TXgtYzA?oc=5",
-      "published": "Thu, 12 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "category": "Afrique",
       "title": "Pools bancaires locaux : financer les grands projets africains - Financial Afrik",
       "summary": "Pools bancaires locaux : financer les grands projets africains &nbsp;&nbsp; Financial Afrik",
       "source": "Financial Afrik",
@@ -115,11 +107,27 @@
     },
     {
       "category": "Afrique",
-      "title": "Emmanuel Macron : Que révèle le sommet Africa Forward sur les relations entre Paris et l'Afrique francophone ? - BBC",
-      "summary": "Emmanuel Macron : Que révèle le sommet Africa Forward sur les relations entre Paris et l'Afrique francophone ? &nbsp;&nbsp; BBC",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NLXN5ekJtTE5tNGtFRGtaQjRGQ1RxZWhoR1ZELWpZUFNfLUNhQ0VLMy1JeHRCOVdDSkhfbXZNQ3ZPNk5DMFF1aGRYWXRqVWw3ME1lYWN3RkxrTUxvdnfSAWNBVV95cUxNWXIzTDktd1o1RVhPdGV1Y3UtUFZsTWZaZTMwOUJDVktNeWI2THhSbF9Oa1RoYmhEdzJkN2liZmEzeXgyNzVoUDd3R29IVWFRS0lETFg0czktZEJlYXpQcWJieGs?oc=5",
-      "published": "Tue, 12 May 2026 07:00:00 GMT"
+      "title": "VIDÉO. Société: entrepreneuses francophones, comment les rendre plus visibles - tv5monde",
+      "summary": "VIDÉO. Société: entrepreneuses francophones, comment les rendre plus visibles &nbsp;&nbsp; tv5monde",
+      "source": "tv5monde",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaFlnc0ZLNE82c0VKYUFaSlg0RDlhSG42V2RqUGV0TDR1OXVwcmtvUXJKZjZoWmJxTHVudE5iRGtiTDdST1A5LUlLcGNGOGRRa2pOdFNkUHpzMWZ2X3laellWSGNyOVJ5Vkdaai1jZ1lzaDZwZ214dmJieG9CU1hyVWZLbEJHTktWNUw5eTBRUTR0VUg1dFlpenpneWVTX2N6ZFdDbnBsZnFnZURTanVqWnJHZzJ5b1prSUlZbjdDVHc?oc=5",
+      "published": "Sat, 19 Dec 2026 06:18:08 GMT"
+    },
+    {
+      "category": "Afrique",
+      "title": "Afrique francophone : 32 % des entreprises utilisent l’IA, le manque de compétences freine l’adoption - Socialnetlink",
+      "summary": "Afrique francophone : 32 % des entreprises utilisent l’IA, le manque de compétences freine l’adoption &nbsp;&nbsp; Socialnetlink",
+      "source": "Socialnetlink",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaHZ3YnRmWURtWWJRQnNUVnNTVUlXZm9OZVo1YjdHWmZfME0yMi1IakJvUWtkT3V1QXZzWlBURzlyaktxNmFMdXY1dm5mY2p3OUdZeHN4RFNnWmQ1eTdPaHdlZUFlWGliSUNydmR2TG1CNjE4MGZuUXdHS1pRZ1dwYU5RSjZESC1mS1JBcg?oc=5",
+      "published": "Thu, 10 Dec 2026 14:59:58 GMT"
+    },
+    {
+      "category": "Afrique",
+      "title": "Afrique: Revue de presse de l'Afrique Francophone du 23 décembre 2026 - allAfrica.fr",
+      "summary": "Afrique: Revue de presse de l'Afrique Francophone du 23 décembre 2026 &nbsp;&nbsp; allAfrica.fr",
+      "source": "allAfrica.fr",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrR2kzOFR0WFRqOHYzem1CRjVGX2NMVFFpWHNVWGU5YUN1dGtpck1ZR2lWbnlDVDl3ZGRYdUhsZEFEQnRaOEFrTm1HcktwZTNOUnFFSFo1cjdVV2pTWGlV?oc=5",
+      "published": "Wed, 23 Dec 2026 09:12:26 GMT"
     },
     {
       "category": "Afrique",
@@ -131,35 +139,27 @@
     },
     {
       "category": "Afrique",
-      "title": "Qu’en est-il des pères de la nation ? Métamorphoses littéraires d’un paradigme politique en Afrique francophone (Pise). Date limite pour l'envoi des propositions repoussée au 20 juillet 2026! - Fabula, la recherche en littérature",
-      "summary": "Qu’en est-il des pères de la nation ? Métamorphoses littéraires d’un paradigme politique en Afrique francophone (Pise). Date limite pour l'envoi des propositions repoussée au 20 juillet 2026! &nbsp;&nbsp; Fabula, la recherche en littérature",
-      "source": "Fabula, la recherche en littérature",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWkt1ZnpoTFFzbU41OHVJUml3STFUWHdwWkFLNlpuc3RqLTBBdzYxVzBnQUtTajJmMFFmRl9FR3k3UUpSVnNiNDRxZ2FRNFFxaGp5eE9Vc2pZaUhDeGRVU24xcGFPd3JudTZpdHVhb1RBN2dLQkgySllUQWVDR2ZZbFlGRkloS0djekxONlgtNUtQSXNadjg5WUJqOWZLZFdzVDV4T0o4M1MxQzg?oc=5",
-      "published": "Sat, 28 Mar 2026 07:00:00 GMT"
+      "title": "Afrique francophone: le niveau catastrophique des jeunes élèves pose problème - Yahoo Actualités",
+      "summary": "Afrique francophone: le niveau catastrophique des jeunes élèves pose problème &nbsp;&nbsp; Yahoo Actualités",
+      "source": "Yahoo Actualités",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcFk1bUptSjRMQW9teEk3UVBuY3diYWJjYlZjN2tudVFraWJRTGtDbmVPWkxLZzJPc1RZc2dfVm9rNVV6QlZ3Vmxxa0J1RG5PLVFuNFpDTHZZOXVHM01fM0tMWjF3NXRReWdCdVhUTzE3c2RKa3lRRXBqNTNOcUJZaGFDcUd4VkM0V1lNc3BuNWRJbzA?oc=5",
+      "published": "Wed, 04 Nov 2026 08:00:00 GMT"
     },
     {
       "category": "Afrique",
-      "title": "Au Kenya, Emmanuel Macron affirme que l'ère du «pré carré» français en Afrique est «terminée» - RFI",
-      "summary": "Au Kenya, Emmanuel Macron affirme que l'ère du «pré carré» français en Afrique est «terminée» &nbsp;&nbsp; RFI",
-      "source": "RFI",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNd2U2SXBXeG9rdkxnTHdwaWZDb3d1dkJDUXFpUDk5cWhBVVl0SXp2STdkc0Y4d1NOT3lwNDc4QUkxS2JpdmlEc3haSHU4emZ6YThIVWc5dUNhX2lLamUtY1RLYU5pVFdyVS1tODFSOXltak9sVjBneVR2YUZNWkNVeUdIYzhzdTR1dllPZzRHQTE3aXFadEVmZ0R1dDVPaHlIR3EwRS1CTTVkYVNnLUZiSVg2SFNQeGVNMzFOaDlfTWpPMmhtRkN2SDJGTXhLRTdRUGo3WnQ0a29ENmVUbjh4eFlQRjQwcG8?oc=5",
-      "published": "Sun, 10 May 2026 07:00:00 GMT"
+      "title": "VIDÉO. Bénin: lancement du Salon des industries musicales d'Afrique francophone - tv5monde",
+      "summary": "VIDÉO. Bénin: lancement du Salon des industries musicales d'Afrique francophone &nbsp;&nbsp; tv5monde",
+      "source": "tv5monde",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdmtUclQ0MWczVXE3THcwY2RSanBybHNpZUxBRUEwdU9VX3M2VTI0OFhHN3VFb2NReGJIZkNhQ1ZKQUdjTFZHU2xJY29hQTlLRzFfZHhseDh1MlB6U3h6dl81QVRFcUgwRHNHQmc0YWdYZjZxOHBoYlVHOE5iMmd6N3EzWldvT1JPOTFBMEFqNXVSMmx3a1M4QVJON0tHQ0RCMHpCeURPNUZRX0kwdUd0SE1rcGoweXctdHFrdHg2TXgtYzA?oc=5",
+      "published": "Thu, 12 Nov 2026 08:00:00 GMT"
     },
     {
       "category": "Afrique",
-      "title": "Pourquoi la France n’est plus le partenaire privilégié de l’Afrique - Le Point",
-      "summary": "Pourquoi la France n’est plus le partenaire privilégié de l’Afrique &nbsp;&nbsp; Le Point",
-      "source": "Le Point",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa1ZLd2tkWmhrVXN1Y2VxZkxlLWpxeUhCYm1KdVlhc0lIa0JGNERfY0NCYzREcktjM3FmRF9OWjVqUHVQM3o2LThJVU5IMlZXb0VZLW1xUVBIOTRLeDNTTXZ2dFNFbnZtaS1HLVEwVWdTV2x5VTlrdkNTMENpb2NNZWZJdEFpeEIyTEt1bUt0WE9LajJiS0VnUEF2REtVWXNNZWxVa1pLUDNONnVmQ0hhb0dhalNrdw?oc=5",
-      "published": "Mon, 20 Jul 2026 07:00:00 GMT"
-    },
-    {
-      "category": "Afrique",
-      "title": "Afrique: Revue de presse de l'Afrique Francophone du 23 décembre 2026 - allAfrica.fr",
-      "summary": "Afrique: Revue de presse de l'Afrique Francophone du 23 décembre 2026 &nbsp;&nbsp; allAfrica.fr",
+      "title": "Afrique: Revue de presse de l'Afrique Francophone du 22 décembre 2026 - allAfrica.fr",
+      "summary": "Afrique: Revue de presse de l'Afrique Francophone du 22 décembre 2026 &nbsp;&nbsp; allAfrica.fr",
       "source": "allAfrica.fr",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrR2kzOFR0WFRqOHYzem1CRjVGX2NMVFFpWHNVWGU5YUN1dGtpck1ZR2lWbnlDVDl3ZGRYdUhsZEFEQnRaOEFrTm1HcktwZTNOUnFFSFo1cjdVV2pTWGlV?oc=5",
-      "published": "Wed, 23 Dec 2026 09:12:26 GMT"
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xOTNIWnlCSHQ4NTAyaFRDeFNHelFKZDB3TkFJLWxqR0swZndhQmJ0elVldld6d2VoZ1lPb1kwLWVaYms5WkdxWmJadzRvYUJhOG9VT2xycFVyS3hPOEZv?oc=5",
+      "published": "Tue, 22 Dec 2026 09:11:56 GMT"
     },
     {
       "category": "Sport",
@@ -211,19 +211,19 @@
     },
     {
       "category": "Sport",
-      "title": "Les Lions U23 du Cameroun sont entrés en stage bloqué - Africa Top Sports",
-      "summary": "Les Lions U23 du Cameroun sont entrés en stage bloqué &nbsp;&nbsp; Africa Top Sports",
-      "source": "Africa Top Sports",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY1FlcVh0dk5wMFhManpqUWowbl91eVZfaUxfSm9FNHRkUmhmUi15ZndwUVBoZ3lkS1FJdnM0RE5wYWgzZy1KNVFHd3JMQlA1aVlfc3NFZHN2UlF4SjBncWxJT2FsMm9rcTgtNGVocm4xN2FMVXNvMFhpVDZoVlB1TG9RMVZTTVNZcXdObTdfSkJRUm9jWUdPeC1DXzFzSU0tTnRtREZTVmdaZlpt?oc=5",
-      "published": "Mon, 21 Dec 2026 21:13:28 GMT"
-    },
-    {
-      "category": "Sport",
       "title": "Équipe du Cameroun : matchs, résultats et effectif des Lions Indomptables - Afrik-Foot",
       "summary": "Équipe du Cameroun : matchs, résultats et effectif des Lions Indomptables &nbsp;&nbsp; Afrik-Foot",
       "source": "Afrik-Foot",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56Y1dCMTYxWENmVHdqYWgxbG1QS2Nvd09FNlVUaFBnM19pMndpWTBMMFMtT3RySVdUT1l1NHR6aTluZU9EVmt2SHpobFBSUTNfOWJYdQ?oc=5",
       "published": "Sun, 29 Nov 2026 18:09:36 GMT"
+    },
+    {
+      "category": "Sport",
+      "title": "Les Lions U23 du Cameroun sont entrés en stage bloqué - Africa Top Sports",
+      "summary": "Les Lions U23 du Cameroun sont entrés en stage bloqué &nbsp;&nbsp; Africa Top Sports",
+      "source": "Africa Top Sports",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY1FlcVh0dk5wMFhManpqUWowbl91eVZfaUxfSm9FNHRkUmhmUi15ZndwUVBoZ3lkS1FJdnM0RE5wYWgzZy1KNVFHd3JMQlA1aVlfc3NFZHN2UlF4SjBncWxJT2FsMm9rcTgtNGVocm4xN2FMVXNvMFhpVDZoVlB1TG9RMVZTTVNZcXdObTdfSkJRUm9jWUdPeC1DXzFzSU0tTnRtREZTVmdaZlpt?oc=5",
+      "published": "Mon, 21 Dec 2026 21:13:28 GMT"
     },
     {
       "category": "Sport",
@@ -267,14 +267,6 @@
     },
     {
       "category": "Gaming",
-      "title": "Les premières images du film inspiré du jeu-vidéo Zelda - franceinfo",
-      "summary": "Les premières images du film inspiré du jeu-vidéo Zelda &nbsp;&nbsp; franceinfo",
-      "source": "franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFh2WG9mZ29McXZhV2lMckw0bGpXMzI3bjA0WUE1Rm91bVNNSnBub3BvNFVmd19XYmdYLWRTczRBSWtJN0Z1R2VYOUx5WlpzOXkwWVg3ck1CUmVQRVlkRk9EY2FrRWI1ZFlkRG9JZWx0UEl1REdXaC1FLTdmVGZDZjZINjJuSnEtSl8wMEJaSm1XaFBpREdmQWlNeTlUVldqcW1rZnZfSWNVYm1SVXJXU0x3QTd3cnRB?oc=5",
-      "published": "Tue, 22 Dec 2026 14:31:40 GMT"
-    },
-    {
-      "category": "Gaming",
       "title": "Vous avez raté les Game Awards 2026 ? Du GOTY aux annonces, on vous résume tout ici - Numerama",
       "summary": "Vous avez raté les Game Awards 2026 ? Du GOTY aux annonces, on vous résume tout ici &nbsp;&nbsp; Numerama",
       "source": "Numerama",
@@ -291,19 +283,19 @@
     },
     {
       "category": "Gaming",
-      "title": "Le remake de Star Wars KOTOR a une mauvaise nouvelle pour les joueurs Xbox - Journal du Geek",
-      "summary": "Le remake de Star Wars KOTOR a une mauvaise nouvelle pour les joueurs Xbox &nbsp;&nbsp; Journal du Geek",
-      "source": "Journal du Geek",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYURtWi1XbGRXSEdtY3M3dG82SXByN0ZJb2V6ZVRCU01RMVdsUjRpejFFZVFnUVRLMXc4WHhac0M4S2RCZ0VPbWszVC02Y0p2enBRN0tCY3lyVjEtYVZXT3VmVkZiT1p2REtuMjZyUGVLQ0R4RFBUM0dZMWtGeGJ1MHlsZ09DSUtaRnBIeWlHSTN6aGhONlh1ZW9XS2Naenk2eTl3NnQ3bFVmRUpWRXhOeUstbm5WWUNQWEZjR3R2UQ?oc=5",
-      "published": "Wed, 23 Dec 2026 10:01:03 GMT"
-    },
-    {
-      "category": "Gaming",
       "title": "Toute l’équipe Xboxygen vous souhaite un joyeux Noël et de belles fêtes de fin d’année ! - Xboxygen",
       "summary": "Toute l’équipe Xboxygen vous souhaite un joyeux Noël et de belles fêtes de fin d’année ! &nbsp;&nbsp; Xboxygen",
       "source": "Xboxygen",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQckRXaXNpekFseFJNOE9fM2pCQUFJVy1mMUkyRVZxcHpOWVE0TmlBZktBV2xaSFN4WURuRWI0Rk5BbGR6RUUyNVZfZEp4RXlwOXVRcGFFbEdTWjF5bk4ybktTUWpYX1NTQmhpWG1oaDhmTnB2emxndG1qbElRU25aNXBIZ0xtd21qVm9UZVdFc09MSGNIT1VEeG1RRk1mRjNsZFYwYVA5aXVkajh4Y0lSMWp3bmtIVFBpU241cUNR?oc=5",
       "published": "Thu, 24 Dec 2026 14:09:21 GMT"
+    },
+    {
+      "category": "Gaming",
+      "title": "Le remake de Star Wars KOTOR a une mauvaise nouvelle pour les joueurs Xbox - Journal du Geek",
+      "summary": "Le remake de Star Wars KOTOR a une mauvaise nouvelle pour les joueurs Xbox &nbsp;&nbsp; Journal du Geek",
+      "source": "Journal du Geek",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYURtWi1XbGRXSEdtY3M3dG82SXByN0ZJb2V6ZVRCU01RMVdsUjRpejFFZVFnUVRLMXc4WHhac0M4S2RCZ0VPbWszVC02Y0p2enBRN0tCY3lyVjEtYVZXT3VmVkZiT1p2REtuMjZyUGVLQ0R4RFBUM0dZMWtGeGJ1MHlsZ09DSUtaRnBIeWlHSTN6aGhONlh1ZW9XS2Naenk2eTl3NnQ3bFVmRUpWRXhOeUstbm5WWUNQWEZjR3R2UQ?oc=5",
+      "published": "Wed, 23 Dec 2026 10:01:03 GMT"
     },
     {
       "category": "Gaming",
@@ -315,11 +307,19 @@
     },
     {
       "category": "Gaming",
-      "title": "GTA 6 : un énorme DLC de 5 chapitres dès 2027 ? Ne vous faites pas avoir par cette rumeur - Journal du Geek",
-      "summary": "GTA 6 : un énorme DLC de 5 chapitres dès 2027 ? Ne vous faites pas avoir par cette rumeur &nbsp;&nbsp; Journal du Geek",
-      "source": "Journal du Geek",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMDRlNWdsUDVMYjc0Wkpiel9HcmNRTEVRSGVSdWpFby0yMmxnR0RmdGdFMnRIMUVpc0NVcjFWdHVia0ZCYmtRc1RTY3psLXpnUUtaRzdyLXVHWnRjcFF4REdDZ0RYUzgxY2hWQTVKakxjSjhVZGYzUnJiczlvMG5aRUNndldDYXZnSWNtaGhuRmRwajZFYm00NWJVLUY5WjNMdUFSVjYyN2VsUWRLTjg3STFUajdZc00tUXhwQ1duQzJUa0I3WWc?oc=5",
-      "published": "Tue, 22 Dec 2026 12:01:06 GMT"
+      "title": "Jeux vidéo : un tournoi Super Smash Bros organisé lors d'une porte ouverte d'un campus à Nantes - Head Topics",
+      "summary": "Jeux vidéo : un tournoi Super Smash Bros organisé lors d'une porte ouverte d'un campus à Nantes &nbsp;&nbsp; Head Topics",
+      "source": "Head Topics",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVC05NHZzUkZSZWtfUTJoZUtSYVRIM3ZPVkVBblJXR0JxUGJhZHpnM2lhbENYeEYxV2JrNC00OW90Z2FmM1ZiMllrb3M0eWhpUDJwM0tCZDQ1RDVyTGNNa1duZFZKNlJkMVRVOVNFZUpsYXNlY0lsQmN3UTE2MDBVR0RGVmhJSmF4Q2pucEdWdm9ZRTRnOHF3?oc=5",
+      "published": "Sat, 26 Dec 2026 05:03:00 GMT"
+    },
+    {
+      "category": "Gaming",
+      "title": "Tomb Raider, Injustice 3, Final Fantasy VII… Les jeux vidéo qui nous attendent en 2027 - Superpouvoir.com",
+      "summary": "Tomb Raider, Injustice 3, Final Fantasy VII… Les jeux vidéo qui nous attendent en 2027 &nbsp;&nbsp; Superpouvoir.com",
+      "source": "Superpouvoir.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10TEFocGpTMHZjV1RwQjh6dVA4UTJCSm1razREbDlLcXhpM0hpRkMyN0E3dGlGYUlSaV9hbmlnYk1Bd1ZydGg2clpoX3pfWGV2dlZjT2pFbVZfcy02dnl1aU10Zw?oc=5",
+      "published": "Fri, 25 Dec 2026 04:45:00 GMT"
     },
     {
       "category": "Tech",
@@ -339,19 +339,19 @@
     },
     {
       "category": "Tech",
-      "title": "« Espace de stockage insuffisant » : la technique pour récupérer plusieurs gigaoctets sans rien perdre - Frandroid",
-      "summary": "« Espace de stockage insuffisant » : la technique pour récupérer plusieurs gigaoctets sans rien perdre &nbsp;&nbsp; Frandroid",
-      "source": "Frandroid",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNVVZoWlM4MnQ5V0hzb01uZGFPRzNkajNjbGlsNFJZMHhLbE9pX2hwTGZ0WlVNZlcwZXRCUWdTWnp3RmIzYnU2NElyb0lDNTBuX3F5anJabWdJWlk1LTI2cnBwV3NOd2pTNFdPa3d6RWhwT0RpZGpCSUhQWjRVdDQ2QktFX1JqUHZ3d2JVWTc5RzFHV19nc3R0enpFbExZZ3VkMFQ3NThWaUtPNlVzZXZ5SEFjN3dJMm55Szc3c3ZEcjl5emp0RVZnS0Y2OElueUZycUdvRjluTld3cFV0a181MVdFVlNqdk1pTkwySHhBUFA3dDktU2NfNFphR00tbm8zS01wWVVlYw?oc=5",
-      "published": "Sun, 06 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "category": "Tech",
       "title": "Vos apps Android codées avec l’IA arrivent sur Google Play Store : voici ce que ça change concrètement - Journal du Geek",
       "summary": "Vos apps Android codées avec l’IA arrivent sur Google Play Store : voici ce que ça change concrètement &nbsp;&nbsp; Journal du Geek",
       "source": "Journal du Geek",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNlZxZlpvejFDdXItNV9sY2xESTZqekVmY256QnlPel9nbnpqNlVlTUdGMVNSbnFGUDZ2WXF3bWxyUV9ldll3Z2tmWVRIWlVJZUV2eUhoQVo1ZHJIZU5aV3BkS2NZWHZYYlV4VldGbE9WZVJHaWxUVG5fb1ZfVF9VQWE1cEUtVWI2VnBhNGM4QmNFUDEwR2o0b2p1c0JjamxHVkd3akdRakp3eTc0c0RDMnBJa1VYMFp2dFJaekwyOHJzWFhTX0R4dTd2OEVzSVN3eWRKdmlnY0s?oc=5",
       "published": "Thu, 15 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "category": "Tech",
+      "title": "« Espace de stockage insuffisant » : la technique pour récupérer plusieurs gigaoctets sans rien perdre - Frandroid",
+      "summary": "« Espace de stockage insuffisant » : la technique pour récupérer plusieurs gigaoctets sans rien perdre &nbsp;&nbsp; Frandroid",
+      "source": "Frandroid",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNVVZoWlM4MnQ5V0hzb01uZGFPRzNkajNjbGlsNFJZMHhLbE9pX2hwTGZ0WlVNZlcwZXRCUWdTWnp3RmIzYnU2NElyb0lDNTBuX3F5anJabWdJWlk1LTI2cnBwV3NOd2pTNFdPa3d6RWhwT0RpZGpCSUhQWjRVdDQ2QktFX1JqUHZ3d2JVWTc5RzFHV19nc3R0enpFbExZZ3VkMFQ3NThWaUtPNlVzZXZ5SEFjN3dJMm55Szc3c3ZEcjl5emp0RVZnS0Y2OElueUZycUdvRjluTld3cFV0a181MVdFVlNqdk1pTkwySHhBUFA3dDktU2NfNFphR00tbm8zS01wWVVlYw?oc=5",
+      "published": "Sun, 06 Dec 2026 08:00:00 GMT"
     },
     {
       "category": "Tech",
@@ -379,27 +379,27 @@
     },
     {
       "category": "Tech",
-      "title": "Apksim lance Android sur Mac sans émulateur classique - KarloBag.eu",
-      "summary": "Apksim lance Android sur Mac sans émulateur classique &nbsp;&nbsp; KarloBag.eu",
-      "source": "KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObDU2dFo0S2o1Z2UtM1JROHFJaDl1REt1UnJvc0VNRW5HdkdPdklNX3kzYXdlX0ctaWUxRTU0WS1jOFFGdlFNTUk1RzZSTnVoVzRRSDkzZnhMbzU4Y19WbXhFX2drMTdRb2hESWdYdWlSb0VZbHFWZ1NTNmF3VEFkNHRBT2NiOExsMEZoTE5UanoyaWk4VHd0SXVxbUxTd1RCb1B4RDdYRXRKZS14eG5lQ2t3c0hRUlU4Zm5qZ3Vqbw?oc=5",
-      "published": "Mon, 14 Dec 2026 08:00:00 GMT"
+      "title": "Cette nouvelle application de Google laisse l'IA prendre le contrôle de votre smartphone (en local) - Numerama",
+      "summary": "Cette nouvelle application de Google laisse l'IA prendre le contrôle de votre smartphone (en local) &nbsp;&nbsp; Numerama",
+      "source": "Numerama",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR3ljR3Q4V1BCczQ5WWdZVFNudldsYlp2X3ZCQTVxWEpuZm1LN0pLbDlxSWNxUlBOOVhXXzV6bWEzNWxRNmFpXzJnN0hmcHYwM0p3NXhXQ1VGQkczVDJFUDlGenRNc0Q1WU1GVjZjWXNKMzd0dmp5UW9lNjB1WFFfQWVWNkNmSHNtemZoaUExUVJIeVl2TWRMRXhPcG5kaFQ3QThTRTBlZ2tId2I0aDZ4SDdMUEVrQkl0MW43bVJlTzY?oc=5",
+      "published": "Tue, 07 Apr 2026 07:00:00 GMT"
     },
     {
       "category": "Tech",
-      "title": "Android 17 : Google déploie la fonction Continue activity - BlogNT",
-      "summary": "Android 17 : Google déploie la fonction Continue activity &nbsp;&nbsp; BlogNT",
-      "source": "BlogNT",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa2pxQVZYelotRmQzR2lYa0NmdnI3Z0E1WGVsU2YzNFMxdlN4b1p6b3IzY3U4TnREUjVRV3Vvc1NkaW1BRi1HOC1YcG1wSjFTZFMwV21ld1FfMHJkTy1CMVROWms4dlRlS05hUEF2U09jZmhKcFA1NHlnVFRnVkhRSzVaTW5ObHR6YWlzeGRuVQ?oc=5",
-      "published": "Fri, 18 Sep 2026 07:00:00 GMT"
+      "title": "Cette application mobile permet de soulager le mal des transports de façon surprenante - TF1 Info",
+      "summary": "Cette application mobile permet de soulager le mal des transports de façon surprenante &nbsp;&nbsp; TF1 Info",
+      "source": "TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaEFyNUVWMTVLQ0k3Z3BUbUNqdE00NnlpTWZ2X0pLNU91NDdKVUNBak13a25RQkF2ckFyQVE4MUNlRG9MWThfTl9CYUl2YUVMQU1FSFdUTTBQLVB1MFZ0ZXl0Ny1aeXpTYzlNR3ZVb1EwaWFqbHVWWi1WZ2NVRTBaNWY2ZVVYbGtJZ045MjM5eksyNmFvQy1JR1RnT2VvRVhtVjNDVkhub3NaWk9vYnJFZTRwME5FYkhrNTl2SWdfUXFjUEZmbjl0QlV1b28?oc=5",
+      "published": "Thu, 02 Apr 2026 07:00:00 GMT"
     },
     {
       "category": "Tech",
-      "title": "Permissions dans les applications mobiles : les recommandations de la CNIL pour respecter la vie privée des utilisateurs - CNIL",
-      "summary": "Permissions dans les applications mobiles : les recommandations de la CNIL pour respecter la vie privée des utilisateurs &nbsp;&nbsp; CNIL",
-      "source": "CNIL",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORWh4RU01eGtuSkFkQ3hXcEN5UjA4WVg4YmlpVlJ0eURHRDZ2VlJNZUdlTjhIaWhsVWtjelkteEhkNUJQM2xmSXk0S1Q0ZFE4X3RoYXFWUWpaQzQ1S0dvSXR3M2lYcUFlaDZqeHNIdGh5ZXAxVTNob2psZVZUbWU0dkpUeFlxT1R1LXVieHBSekFIYkFGcFdubmhNNlNBU1RkRGJRRDNGaC1kbDlGTFVZVA?oc=5",
-      "published": "Tue, 14 Jan 2025 08:00:00 GMT"
+      "title": "Trois outils de confiance pour cloner des applications sur un smartphone Android - JeuxVideo.com",
+      "summary": "Trois outils de confiance pour cloner des applications sur un smartphone Android &nbsp;&nbsp; JeuxVideo.com",
+      "source": "JeuxVideo.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ1NXQlZZM0k0RWVrbXNURWlKS205eHdxNmN2OC1XdTlFbjRoOUR2eHhQSWU5eUtRZmphVzQ5NU1Ubm91Y3gwMHBRRVJWZktyWFZUMWxmUkg2Z3ZCUlQ5eHlGTXd2YlVTeGptZ0tkOUJ6V3p4UE42YzdFWXVtdjBDV0h2ZXpfUnBuYWtIYXNBclhnenpvR3lwOUtCZmxQVG90WVUzMmJ3eEJSLTcwN0l2VWdkRUxVNnVXcVhlaUs5QUo?oc=5",
+      "published": "Tue, 14 Apr 2026 07:00:00 GMT"
     }
   ]
 }
